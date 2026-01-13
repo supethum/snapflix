@@ -1,0 +1,151 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+}
+
+header {
+    background-color: #000000;
+    color: #fff;
+    padding: 1rem;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #000000;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+    color: #ff0000b6;
+}
+
+.payment-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.order-summary {
+    flex-basis: 30%;
+    background-color: #f9f9f94c;
+    padding: 1rem;
+    border-radius: 5px;
+    align-self: flex-start;
+    position: sticky;
+    top: 20px;
+}
+
+#payment-form {
+    flex-basis: 65%;
+}
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.form-group {
+    flex-basis: 48%;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+input {
+    background-color: #333;
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #cccccc4e;
+    border-radius: 4px;
+    color: #fff;
+}
+
+.proceed{
+    background-color: #ff0000c7;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+button {
+    background-color: #b00000;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #00000094;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #333;
+    color: #fff;
+}
+
+.success {
+    color: green;
+    font-weight: bold;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+}
+
+@media screen and (max-width: 768px) {
+    .payment-container {
+        flex-direction: column;
+    }
+
+    .order-summary, #payment-form {
+        flex-basis: 100%;
+    }
+
+    .order-summary {
+        margin-bottom: 2rem;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+
+    .form-group {
+        flex-basis: 100%;
+        margin-bottom: 1rem;
+    }
+}

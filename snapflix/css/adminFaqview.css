@@ -1,0 +1,142 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background: #121212; /* Black background */
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+h2 {
+    color: #e74c3c; /* Red heading */
+    margin-top: -150px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.box-container {
+    width: 80%;
+}
+
+.box {
+    background: #1c1c1c;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+}
+
+.box .heading {
+    background: #e74c3c;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.box .heading h3 {
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.box .heading i {
+    transition: transform 0.3s ease;
+}
+
+.box .content {
+    padding: 20px;
+    line-height: 1.6;
+    color: #bbb;
+    display: none;
+    border-top: 1px solid #333;
+}
+
+.box.active .content {
+    display: block;
+}
+
+.box.active .heading i {
+    transform: rotate(45deg);
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    padding: 10px 20px;
+    border-top: 1px solid #333;
+    background-color: #222;
+}
+
+.actions a {
+    text-decoration: none;
+    margin-left: 15px;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    color: white;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.actions a:first-child {
+    background-color: #e74c3c;
+}
+
+.actions a:first-child:hover {
+    background-color: #c0392b;
+}
+
+.actions a:last-child {
+    background-color: #444;
+}
+
+.actions a:last-child:hover {
+    background-color: #2c2c2c;
+}
+
+/* Button styling */
+.btn {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn button {
+    background-color: #ff0000;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn button:hover {
+    background-color: #6a6a6a;
+}
+
+.btn a {
+    text-decoration: none;
+    color: white;
+    display: block;
+}
+
+.btn button a:hover {
+    color: #fff;
+}

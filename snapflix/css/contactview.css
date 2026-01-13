@@ -1,0 +1,124 @@
+/* Base Styles */
+body {
+    background-color: #000000;
+    color: #f0f2f5;
+    font-family: 'Arial', sans-serif;}
+
+/* Main Container */
+main { 
+    margin-left: 260px;
+    background-color: #1c1c1c;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+}
+
+/* Inquiry Count Container */
+.inquiry-count-container {
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #79242b;
+    text-align: center;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    border: 1px;
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: left;
+    border: 2px solid #f00a0a;
+}
+
+table th {
+    background-color: #bf0010;
+    color: white; 
+}
+
+table td {
+    background-color: #1c1c1c;
+    color: white;
+}
+
+/* Button Styles */
+button {
+    background-color: #ff0015;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #90000070;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    table {
+        display: block; 
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 480px) {
+    table, tbody, tr, th, td {
+        display: block;
+        width: 100%;
+    }
+
+    table thead {
+        display: none;
+    }
+
+    table tr {
+        margin-bottom: 10px;
+        border-bottom: 2px solid #c60011;
+        padding-bottom: 10px;
+    }
+
+    table td {
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+    }
+
+    table td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        width: 45%;
+        padding-right: 10px;
+        white-space: nowrap;
+        text-align: left;
+        font-weight: bold;
+        color: #ff4757; 
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+a {
+    color: rgb(249, 249, 249);
+    text-decoration:none;
+}
+
+a:hover {
+    color: blue;
+}

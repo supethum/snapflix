@@ -1,0 +1,77 @@
+/* FAQ.css */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css');
+body {
+    font-family: Arial, sans-serif;
+    background: rgb(5, 5, 5);
+    padding: 0;
+}
+
+.container {
+    width: 30%;
+    margin-left: 650px;
+    background: #040101;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #d00909;
+}
+
+label {
+    font-weight: bold;
+    color: #ffffff;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    border: 1px solid #444;
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box;
+    background-color: #2c2c2c;
+    color: white;
+}
+
+input[type="submit"] {
+    width: 100%;
+    background: #c01c0a;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+input[type="submit"]:hover {
+    background-color: #8d0d0d;
+}
+
+.faq-link {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    color: #ff0000;
+    font-weight: bold;
+    text-align: center;
+    width: 100%;
+    display: block;
+}
+
+a {
+    margin-right: 8px;
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+

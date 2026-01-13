@@ -1,0 +1,178 @@
+*{
+    border-radius: 10px;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000000;
+    gap: 20px;
+    background-color: black;
+    color: white;
+    
+}
+
+h1, h2, h3 {
+    margin: 0;
+    padding-bottom: 20px;
+    color: red;
+}
+
+a {
+    text-decoration: none;
+    color: red;
+}
+
+
+/* Main Content */
+.main-content {
+    margin-left: 210px;
+    padding: 40px;
+    transition: margin-left 0.3s;
+}
+
+header h1 {
+    text-align: center;
+    font-size: 2.5em;
+    color: red;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.box {
+    background-color: #262626;
+    width: 28%;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+}
+
+.box p{
+    font-size: 50px;
+    margin: 0;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.box h3 {
+    color: red;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+}
+
+/* Notification list styling */
+form{
+    display: flex;
+}
+
+.input_box{
+    margin-left: 15px;
+    background-color: #575757;
+    height: 30px;
+    width: 75%;
+    margin-left: 42px;
+}
+
+.submit_btn{
+    font-weight: b;
+    background-color: #ff0000;
+    cursor: pointer;
+    height: 33pxpx;
+    width: 20%;
+    margin-left: 3px;
+}
+
+.submit_btn:hover{
+    background-color: #cc0000;
+}
+
+.notification-item {
+    color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    box-shadow: #000000;
+    background-color: #2D1E40;
+    margin-bottom: 5px;
+}
+
+/* Styling for the notification message */
+.notification-message {
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffffa3;
+    border-radius: 10px;
+}
+
+/* Styling for the time */
+.notification-time {
+    font-size: 14px;
+    color: #999;
+    margin-left: 10px;
+}
+
+/* Form container styling */
+.notification-form {
+    width: 100px;
+    border-radius: 0px;
+}
+
+/* Delete button styling */
+.delete-btn {
+    color: white;
+    border-radius: 4px;
+    background-color: #ff0000;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 3px;
+}
+
+.delete-btn:hover {
+    background-color: #575757;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .sidebar {
+        display: none;
+    }
+
+    #sidebar-toggle {
+        display: block;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 2em;
+    }
+
+    .box {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.5em;
+    }
+}

@@ -1,0 +1,138 @@
+body{
+    /*background: linear-gradient(#6A284C, #1E002A);*/
+    background-color: black;
+
+}
+
+.page_heading{
+    color: rgba(255, 255, 255, 0.729);
+    text-align: center;
+}
+/*slider start*/
+.slider-container {
+    position: relative;
+    width: 75%;
+    height: 75%;
+    overflow: hidden;
+    margin: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+#slider-image {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow:0 10px 20px rgb(60, 60, 60);
+}
+
+.caption {
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    color: black;
+    padding: 10px 20px;
+    font-size: 20px;
+    border-radius: 25px;
+    opacity: 0;
+    transition: opacity 1s ease-in-out, transform 1s ease-in-out;
+}
+
+.show-caption {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+.prev, .next {
+    position: absolute;
+    top: 45%;
+    background: white;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.prev {
+    color: black;
+    left: 10px;
+}
+
+.next {
+    color: black;
+    right: 10px;
+}
+
+.prev:hover, .next:hover {
+    color: red;
+}
+
+.next:hover, .next:hover {
+    color: red;
+}
+/*slider end*/
+
+/*Movie listing start*/
+
+/* Container for the images */
+.image-container {
+    margin: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+/* Style for each image */
+.image-item { 
+    margin-bottom: 50px;
+    border: 1px solid red;
+    border-radius: 10px;
+    text-align: center;
+    width: 320px;
+    height: 560px;
+    background-color: black;
+    box-shadow:0 10px 20px rgb(60, 60, 60);
+}
+
+.image-item img {
+    border-radius: 10px;
+    display: block;
+    width: 100%;
+    height: 450px; 
+}
+
+.image-item:hover{
+    transition: transform 0.5s;
+    transform: translateY(-10px);
+    box-shadow: red;
+}
+
+
+.movie-name {
+    margin-top: 10px;
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
+
+/* Style for the button */
+.view-button {
+    font-size: 15px;
+    padding: 10px;
+    margin-top: 10px ;
+    border: none;
+    background-color: red;
+    color: white;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-transform: uppercase;
+}
+
+.view-button:hover {
+    background-color: black;
+}
+
+/*movie listing end*/
+
